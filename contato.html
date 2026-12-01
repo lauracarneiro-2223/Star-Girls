@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Pri Cílios | Localização e Agendamento</title>
+        <!-- Ícones -->
+        <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <!-- CSS desta página -->
+        <link rel="stylesheet" href="css/contato.css">
+        <link rel="icon" href="img/logo pri cilios.png" type="image/x-icon">
+        <link rel="stylesheet" href="css/menu-responsivo.css">
+        <script src="js.script/menu-responsivo.js" defer></script>
+    </head>
+    <body>
+        <!-- Cabeçalho e menu -->
+        <header>
+            <div class="logo">
+                <img src="img/logo pri cilios.png"
+                 alt="Logo Pri Cílios"
+                 class="logo-foto">
+            </div>
+            <nav>
+                <ul class="menu" id="navegacao-site">
+                    <li>
+                        <a href="index.html">Início</a>
+                    </li>
+                    <li>
+                        <a href="sobre.html">Sobre</a>
+                    </li>
+                    <li>
+                        <a href="servicos.html">Serviços</a>
+                    </li>
+                    <li>
+                        <a href="galeria.html">Galeria</a>
+                    </li>
+                    <li>
+                        <a href="contato.html">Contato</a>
+                    </li>
+                </ul>
+            </nav>
+             <div class="acoes-cabecalho">
+            <div class="redes-cabecalho">
+                <a class="icone-instagram icone-social" href="https://www.instagram.com/priciliosestetica/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Pri Cílios">
+                    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                </a>
+                <a class="icone-whatsapp icone-social" href="https://api.whatsapp.com/send/?phone=5511917143464" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp da Pri Cílios">
+                    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                </a>
+            </div>
+            <button class="alternar-menu" type="button" aria-label="Abrir menu" aria-controls="navegacao-site" aria-expanded="false">☰</button>
+        </div>
+        </header>
+        <!-- HERO -->
+        <section class="hero-section" style="background-image: url('img/foto\ espaço.png');">
+            <div class="hero-overlay">
+            </div>
+            <div class="hero-content">
+                <span class="badge"> <i class="fa-solid fa-gem"></i> Atendimento Exclusivo </span>
+                <h1>Realçando sua <span class="sem-quebra">beleza natural</span></h1>
+                <p> Atendimento personalizado e espaço climatizado projetado exclusivamente para o seu conforto e bem-estar. </p>
+            </div>
+        </section>
+        <!-- CONTEÚDO -->
+        <main class="main-content">
+            <div class="site-grid">
+                <!-- LOCALIZAÇÃO -->
+                <section id="localizacao" class="site-card">
+                    <div class="card-header">
+                        <h2> <i class="fa-solid fa-map-location-dot"></i> Nosso Studio </h2>
+                        <p> Venha desfrutar de um atendimento focado em alta qualidade e otimização do seu tempo. </p>
+                    </div>
+                    <div class="info-list">
+                        <div class="info-row">
+                            <div class="icon-box">
+                                <i class="fa-solid fa-location-dot">
+                                </i>
+                            </div>
+                            <div>
+                                <h3>Endereço</h3>
+                                <p>Rua Professora Izaura Bayerlein, 28</p>
+                                <p>Vila Monte Serrat — Cotia, SP</p>
+                            </div>
+                        </div>
+                        <div class="info-row">
+                            <div class="icon-box">
+                                <i class="fa-solid fa-clock">
+                                </i>
+                            </div>
+                            <div>
+                                <h3>Horário de Funcionamento</h3>
+                                <p>Terça a Sexta: 08:30 às 20:00</p>
+                                <p>Sábados: 08:30 às 16:00</p>
+                            </div>
+                        </div>
+                        <div class="info-row warning-row">
+                            <div class="icon-box alert-icon">
+                                <i class="fa-solid fa-circle-exclamation">
+                                </i>
+                            </div>
+                            <div>
+                                <h3>Importante</h3>
+                                <p>Atendemos somente com horário agendado.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- MAPA -->
+                    <div class="mapa-container">
+                        <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3655.9470801554817!2d-46.92618012437222!3d-23.606230778769003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cf0760eba7721d%3A0x531e52b7e5fc91ec!2sR.%20Profa.%20Isaura%20Bayerlein%2C%2028%20-%20Centro%2C%20Cotia%20-%20SP%2C%2006717-195!5e0!3m2!1spt-BR!2sbr!4v1788198270598!5m2!1spt-BR!2sbr"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </section>
+                <!-- AGENDAMENTO -->
+                <section id="agenda" class="site-card">
+                    <div class="card-header">
+                        <h2> <i class="fa-solid fa-calendar-day"></i> Agendamento </h2>
+                        <p> Escolha o procedimento desejado para agilizarmos o seu atendimento. </p>
+                    </div>
+                    <form class="booking-form"
+                      id="booking-form"
+                      action="#"
+                      method="POST">
+                        <div class="input-group">
+                            <label for="name"> Nome Completo </label>
+                            <input
+                            type="text"
+                            id="name"
+                            name="nome"
+                            required
+                            placeholder="Digite seu nome">
+                        </div>
+                        <div class="input-group">
+                            <label for="whatsapp"> WhatsApp / Telefone </label>
+                            <input
+                            type="tel"
+                            id="whatsapp"
+                            name="whatsapp"
+                            required
+                            placeholder="(11) 99999-9999">
+                        </div>
+                        <div class="input-group">
+                            <label for="service"> Procedimento Desejado </label>
+                            <select id="service"
+                                name="service"
+                                required>
+                                <option value="" disabled selected>
+                                    Selecione um serviço...
+                                </option>
+                                <optgroup label="Extensão de Cílios">
+                                    <option value="Volume Brasileiro">
+                                        Volume Brasileiro
+                                    </option>
+                                    <option value="Efeito Molhado">
+                                        Efeito Molhado
+                                    </option>
+                                    <option value="Volume Egípcio">
+                                        Volume Egípcio
+                                    </option>
+                                    <option value="Volume Fox">
+                                        Volume Fox
+                                    </option>
+                                </optgroup>
+                                <optgroup label="Estética Facial">
+                                    <option value="Design de Sobrancelhas">
+                                        Design de Sobrancelhas
+                                    </option>
+                                    <option value="Limpeza de Pele">
+                                        Limpeza de Pele
+                                    </option>
+                                </optgroup>
+                            </select>
+                        </div>
+                        <div class="input-row">
+                            <div class="input-group">
+                                <label for="date"> Escolha a Data </label>
+                                <input
+                                type="date"
+                                id="date"
+                                name="date"
+                                required>
+                            </div>
+                            <div class="input-group">
+                                <label for="time"> Horário </label>
+                                <input
+                                type="time"
+                                id="time"
+                                name="time"
+                                required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-submit"> Solicitar Horário no WhatsApp </button>
+                    </form>
+                </section>
+            </div>
+        </main>
+        <!-- Rodapé -->
+        <footer class="site-footer">
+            <div class="footer-compact">
+                <p>&copy; 2026 <strong>Pri Cílios</strong>. Todos os direitos reservados.</p>
+               
+            </div>
+        </footer>
+        <script src="https://vlibras.gov.br/app/vlibras-plugin.js">
+</script>
+        <script>
+  new window.VLibras.Widget(
+    'https://vlibras.gov.br/app',
+    'https://vlibras.gov.br/config/default_logo.json',
+    'random',
+    'R'
+  );
+</script>
+        <!-- Interações da página -->
+        <script>
+
+        /* ROLAGEM SUAVE */
+        document
+            .querySelectorAll(
+                ".menu a, .hero-actions a, .botao"
+            )
+            .forEach(anchor => {
+
+                anchor.addEventListener("click", function (e) {
+
+                    const targetId =
+                        this.getAttribute("href");
+
+                    if (
+                        !targetId ||
+                        !targetId.startsWith("#")
+                    ) {
+                        return;
+                    }
+
+                    const targetSection =
+                        document.querySelector(targetId);
+
+                    if (!targetSection) {
+                        return;
+                    }
+
+                    e.preventDefault();
+
+                    const navbar =
+                        document.querySelector("header");
+
+                    const navbarHeight =
+                        navbar
+                            ? navbar.offsetHeight
+                            : 0;
+
+                    window.scrollTo({
+
+                        top:
+                            targetSection.offsetTop -
+                            navbarHeight -
+                            15,
+
+                        behavior: "smooth"
+
+                    });
+
+                });
+
+            });
+
+
+        /* ============================
+           FORMULÁRIO → WHATSAPP
+           ============================ */
+
+        const bookingForm =
+            document.getElementById("booking-form");
+
+
+        if (bookingForm) {
+
+            bookingForm.addEventListener(
+                "submit",
+                function (e) {
+
+                    e.preventDefault();
+
+                    const nome =
+                        document
+                            .getElementById("name")
+                            .value
+                            .trim();
+
+                    const whatsapp =
+                        document
+                            .getElementById("whatsapp")
+                            .value
+                            .trim();
+
+                    const service =
+                        document
+                            .getElementById("service")
+                            .value;
+
+                    const date =
+                        document
+                            .getElementById("date")
+                            .value;
+
+                    const time =
+                        document
+                            .getElementById("time")
+                            .value;
+
+
+                    if (
+                        !nome ||
+                        !whatsapp ||
+                        !service ||
+                        !date ||
+                        !time
+                    ) {
+                        return;
+                    }
+
+
+                    /*
+                     * NÚMERO DO WHATSAPP
+                     *
+                     * O número abaixo foi montado a partir
+                     * do telefone que já estava no formulário.
+                     *
+                     * Se não for o número correto,
+                     * altere somente esta linha.
+                     */
+                    const numeroWhatsApp =
+                        "5511917143464";
+
+
+                    const mensagem =
+                        "Olá, Pri! Gostaria de solicitar um pré-agendamento.%0A%0A" +
+                        "Nome: " +
+                        encodeURIComponent(nome) +
+                        "%0AWhatsApp: " +
+                        encodeURIComponent(whatsapp) +
+                        "%0AProcedimento: " +
+                        encodeURIComponent(service) +
+                        "%0AData desejada: " +
+                        encodeURIComponent(date) +
+                        "%0AHorário desejado: " +
+                        encodeURIComponent(time);
+
+
+                    const url =
+                        "https://wa.me/" +
+                        numeroWhatsApp +
+                        "?text=" +
+                        mensagem;
+
+
+                    window.open(
+                        url,
+                        "_blank"
+                    );
+
+                }
+            );
+
+        }
+
+    </script>
+        <button type="button" class="contrast-toggle" aria-pressed="false" title="Ativar ou desativar alto contraste"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor"/></svg><span>Alto contraste</span></button>
+        <script src="js.script/contraste.js"></script>
+    </body>
+</html>

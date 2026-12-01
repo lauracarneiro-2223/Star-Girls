@@ -1,0 +1,67 @@
+.alternar-menu {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    body > header {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .alternar-menu {
+        display: grid;
+        place-items: center;
+        flex: 0 0 44px;
+        width: 44px;
+        height: 44px;
+        padding: 0;
+        border: 1px solid #ddbed0;
+        border-radius: 50%;
+        background: #fff8fb;
+        color: #60364f;
+        font: 600 21px/1 system-ui, sans-serif;
+        cursor: pointer;
+    }
+
+    .alternar-menu:hover,
+    .alternar-menu[aria-expanded="true"] {
+        background: #f6e4ef;
+        border-color: #852c6e;
+    }
+
+    .alternar-menu:focus-visible {
+        outline: 2px solid #852c6e;
+        outline-offset: 3px;
+    }
+
+    body > header > nav > .menu {
+        display: none;
+        position: absolute;
+        inset: 100% 0 auto;
+        flex-flow: column nowrap;
+        align-items: stretch;
+        gap: 0;
+        padding: 8px 5%;
+        max-height: calc(100dvh - 78px);
+        overflow-y: auto;
+        background: #fff8fb;
+        border-bottom: 1px solid #ddbed0;
+        box-shadow: 0 8px 16px rgba(80, 30, 30, 0.12);
+    }
+
+    body > header > nav > .menu.aberto {
+        display: flex;
+    }
+
+    body > header > nav > .menu a {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 8px 12px;
+        text-align: left;
+    }
+
+    body > header > nav > .menu a::after {
+        display: none;
+    }
+}
